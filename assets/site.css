@@ -100,6 +100,7 @@ figcaption{color:var(--ink-2);font-size:17px;margin-top:14px;max-width:56ch}
 
 .uses{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,4vw,60px) clamp(20px,2.4vw,36px)}
 .uses img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.uses .wide{grid-column:1/-1}.uses .wide img{aspect-ratio:21/9;object-position:50% 78%}
 .uses h3{margin:20px 0 8px}
 .uses p{color:var(--ink-2);max-width:54ch}
 
@@ -176,6 +177,6 @@ thead th{background:var(--black);color:var(--on-black)}
  .facts dl{grid-template-columns:1fr 1fr}.facts dl>div{padding:18px 16px}.facts dl>div:nth-child(odd){border-left:0;padding-left:0}.facts dl>div:nth-child(n+3){border-top:1px solid #3a3d40}
  .get figure{position:static}.steps{grid-template-columns:1fr;gap:38px}.readout{--cut:18px}.readout .pic{order:-1;aspect-ratio:4/3;min-height:0}.oled{grid-template-columns:minmax(0,1fr) auto;gap:20px 16px}.oled canvas{width:100%;max-width:340px;padding:8px}.oled p{grid-column:1/-1}.fleet .btn{justify-self:start}
  .rows>div,.rows.two>div{grid-template-columns:1fr}.pack-pic{margin-left:calc(-1*var(--gut));margin-right:calc(-1*var(--gut))}.pack-end{grid-template-columns:1fr}.pack-end .btn{justify-self:start}.rows.two p{font-size:17px}.intro{margin-top:-12px}td,th{padding:13px 16px}.ready img{aspect-ratio:4/3}}
-@media(max-width:600px){.uses{grid-template-columns:1fr}.ana{grid-template-columns:1fr}.top .logo img{height:16px}.top .btn{padding:12px 14px;font-size:16px}
+@media(max-width:600px){.uses{grid-template-columns:1fr}.uses .wide img{aspect-ratio:16/10}.ana{grid-template-columns:1fr}.top .logo img{height:16px}.top .btn{padding:12px 14px;font-size:16px}
  .specs tr{display:block;padding:12px 16px;border-top:1px solid var(--silver-2)}.specs tr:first-child{border-top:0}.specs th,.specs td{display:block;width:auto;padding:0;border:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
