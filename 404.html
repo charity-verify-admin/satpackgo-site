@@ -6,21 +6,15 @@
 <title>Page not found — SatPack Go</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<style>
-body{background:#fafaf7;color:#16181b;font-family:'IBM Plex Sans',-apple-system,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}
-.box{text-align:center;padding:24px}
-.box img{height:24px;margin:0 auto 28px;display:block}
-h1{font-size:44px;letter-spacing:-.02em;margin:0 0 10px}
-p{color:#565b63;margin:0 0 26px}
-a{display:inline-block;font-family:ui-monospace,monospace;font-size:14px;font-weight:600;padding:12px 24px;background:#e8720c;color:#fff;text-decoration:none}
-</style>
+<link rel="stylesheet" href="/assets/site.css">
+<style>.box{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;gap:20px}.box h1{font-size:clamp(40px,6vw,76px)}</style>
 </head>
 <body>
 <div class="box">
-  <img src="/assets/logo.png" alt="SatPack Go">
+  <img src="/assets/logo.png" alt="SatPack Go" height="24" width="208">
   <h1>No signal here.</h1>
   <p>This page doesn't exist — but the internet-in-a-case does.</p>
-  <a href="/">Back to satpackgo.com</a>
+  <a class="btn cut" href="/">Back to satpackgo.com</a>
 </div>
 </body>
 </html>

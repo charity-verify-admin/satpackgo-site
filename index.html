@@ -6,7 +6,7 @@
 <title>SatPack Go — Self-Contained Satellite Internet System</title>
 <meta name="description" content="SatPack Go turns any patch of open sky into working internet for your whole family or crew. Set the case down, flip one switch — online in minutes, lid stays shut.">
 <link rel="canonical" href="https://satpackgo.com/">
-<meta name="theme-color" content="#fafaf7">
+<meta name="theme-color" content="#fbfbfa">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -15,579 +15,212 @@
 <meta property="og:url" content="https://satpackgo.com/">
 <meta property="og:title" content="SatPack Go — Internet, anywhere you set it down.">
 <meta property="og:description" content="Starlink Mini, battery, and Wi-Fi in one rugged case. Set it down, flip one switch — online in minutes, lid stays shut. Built in Calgary.">
-<meta property="og:image" content="https://satpackgo.com/assets/og.jpg">
+<meta property="og:image" content="https://satpackgo.com/assets/go/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SatPack Go — Internet, anywhere you set it down.">
 <meta name="twitter:description" content="Starlink Mini, battery, and Wi-Fi in one rugged case. Online in minutes, anywhere. Built in Calgary.">
-<meta name="twitter:image" content="https://satpackgo.com/assets/og.jpg">
+<meta name="twitter:image" content="https://satpackgo.com/assets/go/og.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://satpackgo.com/#genstate","name":"Genstate","url":"https://satpackgo.com/","logo":"https://satpackgo.com/assets/logo.png","email":"hello@satpackgo.com","address":{"@type":"PostalAddress","addressLocality":"Calgary","addressRegion":"AB","addressCountry":"CA"},"areaServed":{"@type":"AdministrativeArea","name":"Alberta"},"description":"Genstate builds SatPack Go, a self-contained satellite internet kit, in Calgary, Alberta. Units are built to order."},
  {"@type":"WebSite","@id":"https://satpackgo.com/#website","url":"https://satpackgo.com/","name":"SatPack Go","publisher":{"@id":"https://satpackgo.com/#genstate"},"inLanguage":"en-CA"}
 ]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#fafaf7;
-  --card:#ffffff;
-  --ink:#16181b;
-  --ink-2:#565b63;
-  --ink-3:#9298a1;
-  --rule:#e2e0da;
-  --rule-2:#c9c6bf;
-  --org:#e8720c;
-  --org-ink:#c25e07;
-  --display:#0b0d10;
-  --sans:'IBM Plex Sans',sans-serif;
-  --mono:'IBM Plex Mono',monospace;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.65;font-size:16px}
-::selection{background:var(--org);color:#fff}
-img{max-width:100%;display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.mono{font-family:var(--mono)}
-
-/* ---------- section scaffold: numbered, ruled, documentary ---------- */
-section{padding:72px 0}
-.sec-head{display:flex;align-items:baseline;gap:18px;border-top:2px solid var(--ink);padding-top:14px;margin-bottom:40px}
-.sec-num{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--org-ink);letter-spacing:.08em}
-.sec-head h2{font-size:clamp(24px,3.4vw,34px);font-weight:700;letter-spacing:-.015em;line-height:1.15}
-.sec-head .sub{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:700px){.sec-head{flex-wrap:wrap}.sec-head .sub{display:none}}
-
-.figcap{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding:10px 2px 0;letter-spacing:.02em}
-.figcap b{color:var(--org-ink);font-weight:600}
-figure{margin:0}
-figure img{border:1px solid var(--rule-2)}
-
-/* ---------- header ---------- */
-header.top{
-  position:sticky;top:0;z-index:50;background:rgba(250,250,247,.95);backdrop-filter:blur(6px);
-  border-bottom:1px solid var(--rule);
-}
-.topbar{display:flex;align-items:center;gap:28px;height:60px}
-.logo{display:block;line-height:0}
-.logo img{height:20px;width:auto;display:block}
-.topbar nav{display:flex;gap:18px;margin-left:auto}
-.topbar nav a{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);text-decoration:none;letter-spacing:.04em;white-space:nowrap}
-.topbar nav a:hover{color:var(--org-ink)}
-.btn{
-  display:inline-block;font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.04em;
-  padding:11px 20px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);
-  background:transparent;transition:background .15s,color .15s;white-space:nowrap;
-}
-.btn:hover{background:var(--ink);color:#fff}
-.btn.solid{background:var(--org);border-color:var(--org);color:#fff}
-.btn.solid:hover{background:var(--org-ink);border-color:var(--org-ink)}
-@media(max-width:1080px){.topbar nav{display:none}.topbar .btn{margin-left:auto}}
-
-/* ---------- masthead ---------- */
-.mast{padding:64px 0 56px;border-bottom:1px solid var(--rule)}
-.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--org-ink);font-weight:600}
-.mast h1{
-  font-size:clamp(38px,6.2vw,68px);font-weight:700;letter-spacing:-.025em;line-height:1.04;
-  margin:16px 0 20px;color:var(--display);max-width:760px;
-}
-.lede{font-size:18px;font-weight:300;color:var(--ink-2);max-width:600px;line-height:1.6}
-.lede b{font-weight:500;color:var(--ink)}
-.mast-ctas{display:flex;gap:12px;margin:30px 0 0;flex-wrap:wrap}
-.mast-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.mast-photo{margin:0}
-.mast-photo img{width:100%;max-width:440px;display:block;margin:0 auto;border:none;filter:drop-shadow(0 22px 34px rgba(20,22,26,.22))}
-@media(max-width:860px){.mast-grid{grid-template-columns:1fr;gap:28px}.mast-photo img{max-width:320px}}
-
-/* full-bleed video hero */
-.vhero{position:relative;height:clamp(540px,88vh,880px);overflow:hidden;border-bottom:1px solid var(--rule);background:#0a0c12}
-.vhero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vhero-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,10,14,.66) 0%,rgba(8,10,14,.30) 34%,rgba(8,10,14,0) 58%)}
-.vhero-copy{position:absolute;left:0;right:0;top:72px;animation:heroIn 1.8s cubic-bezier(.22,.61,.36,1) .4s both}
-.vhero .kicker{color:#ffa64d}
-.vhero h1{color:#fff;max-width:820px}
-.vhero .lede{color:rgba(255,255,255,.86)}
-.vhero .lede b{color:#fff}
-.btn.ghost{border-color:rgba(255,255,255,.9);color:#fff}
-.btn.ghost:hover{background:rgba(255,255,255,.14)}
-@keyframes heroIn{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.vhero-copy{animation:none}}
-@media(max-width:700px){.vhero{height:clamp(480px,74vh,640px)}.vhero-copy{top:40px}}
-
-/* facts + product shot band under the hero */
-.sub-band{padding:44px 0 48px}
-.mast-photo.scene img{max-width:100%;border:1px solid var(--rule-2);filter:none}
-.sub-band .facts{grid-template-columns:1fr 1fr;margin-top:0}
-.sub-band .facts>div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
-.sub-band .facts>div:nth-child(even){border-right:none}
-
-/* key-facts row: datasheet style */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule-2);margin-top:44px;background:var(--card)}
-.facts>div{padding:16px 18px;border-right:1px solid var(--rule)}
-.facts>div:last-child{border-right:none}
-.facts .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
-.facts .v{font-size:19px;font-weight:600;margin-top:2px;letter-spacing:-.01em}
-@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}.facts>div{border-bottom:1px solid var(--rule)}}
-
-.hero-fig{margin-top:44px}
-.hero-fig img,.hero-fig video{width:100%;border:1px solid var(--rule-2);display:block}
-/* hybrid first screen: media-dominant, Starlink-confident, datasheet body below */
-.mast h1{font-size:clamp(38px,5.5vw,64px);line-height:1.04;letter-spacing:-.022em;margin:10px 0 14px}
-.mast .lede{font-size:clamp(17px,2vw,21px)}
-.btn.big{font-size:16px;padding:14px 28px}
-.hero-cinema{margin:40px 0 0}
-.hero-cinema video,.hero-cinema img{width:100%;aspect-ratio:2.35/1;object-fit:cover;border:0;border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
-@media(max-width:700px){.hero-cinema video,.hero-cinema img{aspect-ratio:16/10}}
-
-/* ---------- anatomy callouts ---------- */
-.ana{display:grid;grid-template-columns:230px 1fr 250px;gap:26px;align-items:center;position:relative}
-.ana-fig{position:relative;margin:0;max-width:520px;justify-self:center;width:100%}
-.ana-fig img{border:none;width:100%;display:block}
-.ana-dot{position:absolute;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--org);border:2px solid #fff;box-shadow:0 0 0 1px var(--rule-2);z-index:2;transition:transform .12s}
-.ana-dot i{display:none}
-.ana-dot.on{transform:scale(1.5)}
-.ana-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
-.ana-svg line{stroke:var(--rule-2);stroke-width:1.5}
-.ana-svg line.on{stroke:var(--org);stroke-width:2}
-.ana-label{position:relative;padding:12px 14px 12px 38px;border:1px solid var(--rule);background:var(--card);margin:12px 0;transition:border-color .12s}
-.ana-label.on{border-color:var(--org)}
-.ana-n{position:absolute;left:12px;top:13px;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--org-ink)}
-.ana-label h4{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
-.ana-label p{font-size:12.5px;color:var(--ink-2);line-height:1.5;margin-top:2px}
-@media(max-width:900px){
-  .ana{display:block}
-  .ana-svg{display:none}
-  .ana-fig{max-width:420px;margin:0 auto}
-  .ana-dot{width:20px;height:20px;margin:-10px 0 0 -10px}
-  .ana-dot i{display:block;font-style:normal;font-family:var(--mono);font-size:10.5px;font-weight:600;color:#fff;text-align:center;line-height:16px}
-  .ana-col{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-  .ana-col .ana-label{margin:6px 0}
-}
-@media(max-width:560px){.ana-col{grid-template-columns:1fr}}
-
-/* ---------- deploy steps ---------- */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.step{border-top:1px solid var(--rule-2);padding-top:16px}
-.step .n{font-family:var(--mono);font-weight:600;font-size:13px;color:var(--org-ink)}
-.step h3{font-size:19px;font-weight:600;margin:8px 0 8px;letter-spacing:-.01em}
-.step p{color:var(--ink-2);font-size:15px}
-@media(max-width:820px){.steps{grid-template-columns:1fr}}
-
-/* ---------- what you get ---------- */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-@media(max-width:900px){.split{grid-template-columns:1fr}}
-.get-list{list-style:none}
-.get-list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
-.get-list li:first-child{padding-top:0}
-.get-list .gi{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--org-ink);min-width:30px;padding-top:4px}
-.get-list h4{font-size:16.5px;font-weight:600;margin-bottom:3px;letter-spacing:-.01em}
-.get-list p{color:var(--ink-2);font-size:14.5px}
-
-/* ---------- readout ---------- */
-.readout{background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.oled-fig{max-width:400px}
-.oled{
-  background:#0a0c12;border:1px solid var(--rule-2);padding:28px 30px 24px;
-}
-.oled .chg{font-family:var(--mono);font-size:12px;color:#ffd75e;letter-spacing:.08em;border-bottom:1px solid #232634;padding-bottom:12px;margin-bottom:16px}
-.oled .big{font-size:62px;font-weight:700;line-height:1;color:#9fd8ff;font-family:var(--sans);letter-spacing:-.02em}
-.oled .cap{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:#51708a;text-transform:uppercase;margin-top:6px}
-.oled .row2{display:flex;justify-content:space-between;margin-top:22px;padding-top:14px;border-top:1px solid #232634}
-.oled .row2 .k{font-family:var(--mono);font-size:10px;color:#41546a;letter-spacing:.12em;text-transform:uppercase}
-.oled .row2 .v{font-size:19px;font-weight:600;color:#9fd8ff;margin-top:2px}
-.tele-list{list-style:none;margin-top:8px}
-.tele-list li{padding:12px 0 12px 26px;border-bottom:1px solid var(--rule);color:var(--ink-2);font-size:15px;position:relative}
-.tele-list li::before{content:"—";position:absolute;left:0;color:var(--org-ink);font-weight:600}
-
-/* ---------- pixel OLED replica ---------- */
-.oledpx{background:#07080c;border:1px solid #232634;border-radius:6px;padding:14px;box-shadow:inset 0 0 40px rgba(0,0,0,.55)}
-.oledpx canvas{width:100%;display:block;image-rendering:pixelated}
-.oled-row{display:flex;align-items:center;gap:22px}
-.press-btn{border:none;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
-.press-btn img{height:80px;width:auto;display:block;border:none;filter:drop-shadow(0 3px 6px rgba(20,22,26,.3));transition:transform .08s}
-.press-btn:active img{transform:scale(.93)}
-.try-note{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);letter-spacing:.1em}
-
-/* ---------- runway calculator ---------- */
-.calc{margin-top:28px;border:1px solid var(--rule-2);padding:18px 18px 14px;background:var(--card)}
-.calc .t{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.14em;color:var(--org-ink);text-transform:uppercase}
-.calc .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:14px}
-.calc .out{font-family:var(--mono);font-size:34px;font-weight:600;color:var(--ink);white-space:nowrap}
-.calc .out small{font-size:16px;color:var(--ink-3)}
-.calc .lbl{font-family:var(--mono);font-size:11.5px;color:var(--ink-2)}
-.calc input[type=range]{width:100%;accent-color:#e8720c;margin-top:6px}
-.calc .ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-top:2px}
-.calc .fine{font-size:11.5px;color:var(--ink-3);margin-top:12px;line-height:1.55;border-top:1px solid var(--rule);padding-top:10px}
-
-/* ---------- dimension drawing ---------- */
-.dim-photo{margin-top:0}
-.dim-wrap{position:relative}
-.dim-photo img{width:100%;display:block;border:1px solid var(--rule-2)}
-.dim-photo svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.dim-wrap{background:#fff;border:1px solid var(--rule-2)}
-.dim-wrap img{border:none}
-.dim-photo .dl{stroke:var(--org);stroke-width:2.5;opacity:.95}
-.dim-photo text{font-family:var(--mono);font-size:26px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:5px;letter-spacing:.02em}
-.dim-photo .wk{font-size:20px;letter-spacing:.14em}
-
-/* ---------- 3D case model ---------- */
-.model-fig{margin-top:28px}
-.model-box{position:relative;background:#fff;border:1px solid var(--rule-2)}
-.model-box canvas{width:100%;height:440px;display:block;cursor:grab;touch-action:none}
-.model-box canvas:active{cursor:grabbing}
-.model-hint{position:absolute;right:12px;bottom:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);pointer-events:none;text-transform:uppercase}
-@media(max-width:700px){.model-box canvas{height:300px}}
-
-/* ---------- uses ---------- */
-.uses{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-@media(max-width:900px){.uses{grid-template-columns:1fr 1fr}}
-.use img{aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--rule-2)}
-.use h3{font-size:16px;font-weight:600;margin:12px 0 4px;letter-spacing:-.01em}
-.use p{font-size:13.5px;color:var(--ink-2);line-height:1.5}
-
-/* ---------- editions ---------- */
-.eds{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-@media(max-width:820px){.eds{grid-template-columns:1fr}}
-.fleet{border:1px solid var(--rule-2);border-left:4px solid var(--org);background:var(--card);padding:24px 28px;margin-top:28px}
-.fleet h3{font-size:20px;font-weight:700;letter-spacing:-.01em;margin:6px 0 8px}
-.fleet p{color:var(--ink-2);font-size:15px;max-width:72ch}
-.fleet .btn{margin-top:16px}
-.ed{border:1px solid var(--rule-2);background:var(--card);padding:30px 30px 26px}
-.ed.solar{border-color:var(--org);border-width:1.5px}
-.ed .et{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-.ed.solar .et{color:var(--org-ink)}
-.ed h3{font-size:22px;font-weight:700;margin:8px 0 2px;letter-spacing:-.015em}
-.ed .price{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px}
-.ed .sub{color:var(--ink-2);font-size:14.5px;min-height:44px}
-.ed ul{list-style:none;margin-top:18px}
-.ed li{padding:9px 0 9px 24px;border-bottom:1px solid var(--rule);font-size:14.5px;color:var(--ink-2);position:relative}
-.ed li::before{content:"✓";position:absolute;left:2px;color:var(--org-ink);font-weight:600;font-size:13px}
-.ed li.off{color:var(--ink-3)}
-.ed li.off::before{content:"—";color:var(--ink-3)}
-
-/* ---------- gallery / field ---------- */
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-@media(max-width:820px){.gal{grid-template-columns:1fr}}
-.gal figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.gal .wide{grid-column:span 2}
-@media(max-width:820px){.gal .wide{grid-column:span 1}}
-
-/* ---------- order ---------- */
-.order{background:var(--card);border-top:2px solid var(--ink)}
-.order-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
-@media(max-width:900px){.order-grid{grid-template-columns:1fr}}
-.order h2{font-size:clamp(26px,3.6vw,38px);font-weight:700;letter-spacing:-.02em;line-height:1.12;margin:8px 0 14px}
-.order p{color:var(--ink-2);max-width:520px}
-.order .price-line{font-family:var(--mono);font-size:14px;margin:18px 0 24px;color:var(--ink)}
-.order .price-line b{color:var(--org-ink)}
-.how{list-style:none;border:1px solid var(--rule-2);background:var(--paper)}
-.how li{display:flex;gap:14px;padding:14px 18px;border-bottom:1px solid var(--rule);font-size:14.5px;color:var(--ink-2)}
-.how li:last-child{border-bottom:none}
-.how .hn{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--org-ink);min-width:22px;padding-top:2px}
-.how b{color:var(--ink);font-weight:600}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--rule);padding:28px 0;background:var(--paper)}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);letter-spacing:.03em}
-</style>
+<link rel="preload" href="assets/fonts/BarlowSemiCondensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap topbar">
-    <a class="logo" href="#top"><img src="assets/logo.png" alt="SatPack Go"></a>
-    <nav>
-      <a href="#case">01 The Case</a>
-      <a href="#deploy">02 Deploy</a>
-      <a href="#get">03 What You Get</a>
-      <a href="#readout">04 Readout</a>
-      <a href="#uses">05 Uses</a>
-      <a href="#editions">06 Editions</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="assets/logo.png" alt="SatPack Go" width="173" height="20"></a>
+    <nav aria-label="Main">
+      <a href="#case">The Case</a>
+      <a href="#deploy">Deploy</a>
+      <a href="#get">What You Get</a>
+      <a href="#readout">Readout</a>
+      <a href="#uses">Uses</a>
+      <a href="#editions">Editions</a>
       <a href="departments.html">Departments</a>
     </nav>
-    <a class="btn solid" href="#order">Get in touch</a>
+    <a class="btn cut" href="#order">Get in touch</a>
   </div>
 </header>
 
-<!-- ================= MASTHEAD (hybrid: cinematic first screen, datasheet after) ================= -->
-<div class="vhero" id="top">
-  <video autoplay muted loop playsinline preload="auto" poster="assets/generated/hero_camp_poster.jpg" aria-label="SatPack Go set on a mountain boulder while a whole campsite works online behind it">
-    <source src="assets/video/hero_journey_loop.mp4" type="video/mp4">
-    <img src="assets/generated/hero_camp_poster.jpg" alt="SatPack Go set on a mountain boulder while a whole campsite works online behind it">
+<main>
+<div class="hero-video">
+  <video class="loop" autoplay muted loop playsinline preload="auto" poster="assets/go/hero_poster.jpg" aria-label="SatPack Go in use at a campsite, a horse camp, a construction site, a wildfire evacuation and beside a campfire">
+    <source src="assets/video/go_hero_m.mp4" type="video/mp4" media="(max-width:820px)">
+    <source src="assets/video/go_hero.mp4" type="video/mp4">
   </video>
-  <div class="vhero-scrim"></div>
-  <div class="vhero-copy">
-    <div class="wrap">
-      <span class="kicker">Portable Internet Kit</span>
+  <button class="btn cut sound" id="playSound" type="button">Play with sound</button>
+</div>
+<dialog class="player" id="player" aria-label="SatPack Go video">
+  <video controls playsinline preload="none" src="assets/video/go_montage.mp4"></video>
+  <form method="dialog"><button class="btn cut">Close</button></form>
+</dialog>
+
+<div class="hero-copy">
+  <div class="wrap">
+    <div>
+      <p class="what">Portable Internet Kit</p>
       <h1>Internet, anywhere you set it down.</h1>
-      <p class="lede">No towers. No outlet. No setup. <b>It just works.</b></p>
-      <div class="mast-ctas">
-        <a class="btn solid big" href="#order">Get in touch</a>
-        <a class="btn ghost" href="#deploy">How it works</a>
-      </div>
+    </div>
+    <div>
+      <p class="lede">No towers. No outlet. No setup. <strong>It just works.</strong></p>
+      <div class="btns"><a class="btn cut" href="#order">Get in touch</a><a class="btn dark cut" href="#deploy">How it works</a></div>
     </div>
   </div>
 </div>
 
-<div class="mast sub-band">
-  <div class="wrap mast-grid">
-    <div class="facts">
-      <div><div class="k">In a blackout</div><div class="v">Reach anyone</div></div>
-      <div><div class="k">From one charge</div><div class="v">12+ hours</div></div>
-      <div><div class="k">Setup</div><div class="v">~3 min, no tools</div></div>
-      <div><div class="k">Cell coverage needed</div><div class="v">None</div></div>
-    </div>
-    <figure class="mast-photo">
-      <img src="assets/photos/real_front_web.png" alt="SatPack Go case, front face with the operate label: lay flat, this face to open sky">
-    </figure>
-  </div>
-</div>
+<div class="facts"><div class="wrap"><dl>
+  <div><dt>In a blackout</dt><dd>Reach anyone</dd></div>
+  <div><dt>From one charge</dt><dd>12+ hours</dd></div>
+  <div><dt>Setup</dt><dd>~3 min, no tools</dd></div>
+  <div><dt>Cell coverage needed</dt><dd>None</dd></div>
+</dl></div></div>
 
-<!-- ================= 01 THE CASE (interactive callouts) ================= -->
 <section id="case">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">01</span><h2>Everything in one case.</h2><span class="sub">Hardware</span></div>
+    <h2>Everything in one case.</h2>
     <div class="ana" id="ana">
       <div class="ana-col">
-        <div class="ana-label" data-a="starlink"><span class="ana-n">1</span><h4>Integrated Starlink Mini</h4><p>Lives under the cover and works right through it. Lay the case label-up.</p></div>
-        <div class="ana-label" data-a="inside"><span class="ana-n">2</span><h4>Battery + Wi-Fi inside</h4><p>30 Ah battery, and Wi-Fi your whole team connects to. 12+ hours per charge.</p></div>
+        <div class="ana-label" data-a="starlink"><h4><b>1</b>Integrated Starlink Mini</h4><p>Lives under the cover and works right through it. Lay the case label-up.</p></div>
+        <div class="ana-label" data-a="inside"><h4><b>2</b>Battery + Wi-Fi inside</h4><p>30 Ah battery, and Wi-Fi your whole team connects to. 12+ hours per charge.</p></div>
       </div>
       <figure class="ana-fig">
-        <img src="assets/photos/real_34side.png" alt="SatPack Go case, three-quarter view showing the cover and the side control panel" id="anaImg">
-        <span class="ana-dot" data-a="starlink" style="left:32%;top:36%"><i>1</i></span>
-        <span class="ana-dot" data-a="inside" style="left:58%;top:74%"><i>2</i></span>
-        <span class="ana-dot" data-a="charge" style="left:87%;top:36.5%"><i>3</i></span>
-        <span class="ana-dot" data-a="solar" style="left:89.5%;top:51%"><i>4</i></span>
-        <span class="ana-dot" data-a="readout" style="left:86%;top:56%"><i>5</i></span>
-        <span class="ana-dot" data-a="switch" style="left:90%;top:58%"><i>6</i></span>
+        <img src="assets/go/case.webp" width="1500" height="1105" alt="SatPack Go: silver case with a white lid, black corner bumpers, an orange handle, and the control panel on the side" id="anaImg">
+        <span class="ana-dot" data-a="starlink" style="left:41%;top:26%"><i>1</i></span>
+        <span class="ana-dot" data-a="inside" style="left:21%;top:52%"><i>2</i></span>
+        <span class="ana-dot" data-a="charge" style="left:56.7%;top:67%"><i>5</i></span>
+        <span class="ana-dot" data-a="readout" style="left:65.8%;top:58%"><i>3</i></span>
+        <span class="ana-dot" data-a="switch" style="left:67.4%;top:66.8%"><i>4</i></span>
       </figure>
       <div class="ana-col">
-        <div class="ana-label" data-a="charge"><span class="ana-n">3</span><h4>Charge port</h4><p>Recharge from any 120 V wall outlet.</p></div>
-        <div class="ana-label" data-a="solar"><span class="ana-n">4</span><h4>Solar power input</h4><p>Plug in the folding panel — Solar edition runs indefinitely.</p></div>
-        <div class="ana-label" data-a="readout"><span class="ana-n">5</span><h4>Battery readout</h4><p>Battery percent and hours remaining, on the outside.</p></div>
-        <div class="ana-label" data-a="switch"><span class="ana-n">6</span><h4>Power switch</h4><p>One flip. Online in about three minutes.</p></div>
+        <div class="ana-label" data-a="readout"><h4><b>3</b>Battery readout</h4><p>Battery percent and hours remaining, on the outside.</p></div>
+        <div class="ana-label" data-a="switch"><h4><b>4</b>Power switch</h4><p>One flip. Online in about three minutes.</p></div>
+        <div class="ana-label" data-a="charge"><h4><b>5</b>Charge port</h4><p>Recharge from any 120 V wall outlet.</p></div>
       </div>
       <svg class="ana-svg" id="anaSvg" aria-hidden="true"></svg>
     </div>
   </div>
 </section>
 
-<!-- ================= 02 DEPLOY ================= -->
 <section id="deploy">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">02</span><h2>Online in minutes. Zero assembly.</h2><span class="sub">Field deployment</span></div>
-    <div class="steps">
-      <div class="step">
-        <span class="n">T+0:00 · STEP 1</span>
-        <h3>Set it down</h3>
-        <p>Lay the case flat under open sky, label up. The antenna works through the lid, rain or snow.</p>
-      </div>
-      <div class="step">
-        <span class="n">T+0:30 · STEP 2</span>
-        <h3>Power on</h3>
-        <p>Flip the switch on the side panel. The display shows battery level and hours remaining.</p>
-      </div>
-      <div class="step">
-        <span class="n">T+3:00 · STEP 3</span>
-        <h3>Do normal things</h3>
-        <p>Join the Wi-Fi. Calls, maps, email — the same as at home, hours from the nearest tower.</p>
-      </div>
-    </div>
+    <h2>Online in minutes. Zero assembly.</h2>
+    <ol class="steps">
+      <li><img class="cut" src="assets/go/setdown.jpg" width="1300" height="867" loading="lazy" alt="SatPack Go lying flat on coastal rock under open sky"><span class="t">T+0:00 · Step 1</span><h3>Set it down</h3><p>Lay the case flat under open sky, label up. The antenna works through the lid, rain or snow.</p></li>
+      <li><img class="cut" src="assets/go/power.jpg" width="924" height="616" loading="lazy" alt="The lit power button and battery display on the side panel"><span class="t">T+0:30 · Step 2</span><h3>Power on</h3><p>Flip the switch on the side panel. The display shows battery level and hours remaining.</p></li>
+      <li><img class="cut" src="assets/go/online.jpg" width="1300" height="731" loading="lazy" alt="Campers cooking and using a laptop with SatPack Go on a boulder between them"><span class="t">T+3:00 · Step 3</span><h3>Do normal things</h3><p>Join the Wi-Fi. Calls, maps, email — the same as at home, hours from the nearest tower.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ================= 02 WHAT YOU GET ================= -->
-<section id="get" style="padding-top:0">
+<section id="get">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">03</span><h2>Real internet, not an SOS text.</h2><span class="sub">What you get</span></div>
-    <div class="split">
-      <ul class="get-list">
-        <li><span class="gi">3.1</span><div><h4>Everyone online, at full speed</h4><p>Real internet for every phone and laptop with you — video calls, maps, banking. There's a Starlink Mini and Wi-Fi inside.</p></div></li>
-        <li><span class="gi">3.2</span><div><h4>12+ hours from one charge</h4><p>At least 12 hours on the built-in battery, or indefinitely with a solar panel. Recharges from any wall outlet.</p></div></li>
-        <li><span class="gi">3.3</span><div><h4>Know exactly where you stand</h4><p>The side display shows battery percent and hours remaining, so you always know where you stand.</p></div></li>
-        <li><span class="gi">3.4</span><div><h4>Ready the day it matters</h4><p>It can sit in a closet for months and still work in the rain the day you grab it.</p></div></li>
-        <li><span class="gi">3.5</span><div><h4>Grows with the job</h4><p>The Solar edition adds a folding panel. Wider Wi-Fi coverage for film sets and work camps is available as a custom build.</p></div></li>
-        <li><span class="gi">3.6</span><div><h4>Works on the move</h4><p>Strap it flat to a roof rack and it works while you drive — nothing to plug in. (In-motion use depends on your Starlink plan.)</p></div></li>
+    <h2>Real internet, not an SOS text.</h2>
+    <div class="get">
+      <figure>
+        <img src="assets/go/top.webp" width="1200" height="1091" loading="lazy" alt="SatPack Go from above, with the lettering on the lid: lay flat, this face to open sky">
+        <figcaption>Half the size of a carry-on. Light enough to carry one-handed. 333 × 343 × 159 mm (13.1 × 13.5 × 6.3 in).</figcaption>
+      </figure>
+      <ul>
+        <li><h3>Everyone online, at full speed</h3><p>Real internet for every phone and laptop with you — video calls, maps, banking. There's a Starlink Mini and Wi-Fi inside.</p></li>
+        <li><h3>12+ hours from one charge</h3><p>At least 12 hours on the built-in battery, or indefinitely with a solar panel. Recharges from any wall outlet.</p></li>
+        <li><h3>Know exactly where you stand</h3><p>The side display shows battery percent and hours remaining, so you always know where you stand.</p></li>
+        <li><h3>Ready the day it matters</h3><p>It can sit in a closet for months and still work in the rain the day you grab it.</p></li>
+        <li><h3>Grows with the job</h3><p>The Solar edition adds a folding panel. Wider Wi-Fi coverage for film sets and work camps is available as a custom build.</p></li>
+        <li><h3>Works on the move</h3><p>Strap it flat to a roof rack and it works while you drive — nothing to plug in. (In-motion use depends on your Starlink plan.)</p></li>
       </ul>
-      <div>
-        <figure class="dim-photo">
-          <div class="dim-wrap">
-          <img src="assets/photos/real_topangle_web.png" alt="SatPack Go case seen from above at an angle">
-          </div>
-          <figcaption class="figcap"><b>Fig. 03</b> — Half the size of a carry-on. Light enough to carry one-handed. 445 × 361 × 182 mm (17.5 × 14.2 × 7.2 in) · 6.2 lb (2.8 kg).</figcaption>
-        </figure>
-      </div>
     </div>
-    <!-- Fig. 02c (3D model) TEMPORARILY PULLED 2026-07-21: the V300 STLs in the
-         repo are INTERIOR reference geometry (used for boolean fit work) — they
-         don't carry the sculpted exterior, so the render didn't look like the
-         product. Returns when the real unit is photogrammetry-scanned (Shot G
-         in the photo brief). Viewer JS stays; it no-ops without this canvas.
-    <figure class="model-fig">
-      <div class="model-box">
-        <canvas id="caseCanvas" aria-label="Interactive 3D model of the SatPack Go case — drag to rotate"></canvas>
-        <div class="model-hint" id="modelHint">drag to rotate</div>
-      </div>
-      <figcaption class="figcap"><b>Fig. 02c</b> — Not an artist's impression: this is the actual engineering geometry. Drag it.</figcaption>
-    </figure>
-    -->
-
   </div>
 </section>
 
-<!-- ================= 03 READOUT ================= -->
-<section id="readout" class="readout">
+<section id="readout">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">04</span><h2>Know how much power you have left.</h2><span class="sub">Power readout</span></div>
-    <div class="split">
-      <div>
-        <p style="color:var(--ink-2);max-width:480px;margin-bottom:10px">You shouldn't have to guess how much battery is left. The display tells you.</p>
-        <ul class="tele-list">
+    <div class="readout cut">
+      <div class="txt">
+        <h2>Know how much power you have left.</h2>
+        <p>You shouldn't have to guess how much battery is left. The display tells you.</p>
+        <ul>
           <li>Shows battery percent and hours remaining, measured by a hardware fuel gauge</li>
           <li>Tells you when it's charging and when it's full</li>
           <li>Runs its own fan when it gets warm, and sleeps between uses</li>
         </ul>
       </div>
-      <figure class="oled-fig">
-        <div class="oled-row">
-          <div class="oledpx" style="max-width:290px;flex:0 1 290px">
-            <canvas id="oledCanvas" width="128" height="64" aria-label="Working replica of the SatPack Go side-panel display"></canvas>
-          </div>
-          <button class="press-btn" id="peekBtn" type="button" aria-label="Press like the button on the case">
-            <img src="assets/photos/press_button.png" alt="">
-            <span class="try-note">try me</span>
-          </button>
-        </div>
-        <figcaption class="figcap" style="max-width:400px;margin-top:12px"><b>Fig. 04</b> — The display on the side of the case, shown about 3× actual size. It shows charging and battery level; the bottom row scrolls through time remaining, voltage, and the temperature inside the box.</figcaption>
-      </figure>
+      <div class="pic"><img src="assets/go/dash.jpg" width="1600" height="1018" loading="lazy" alt="SatPack Go control panel: charge port, battery display, battery button and power button"></div>
+      <div class="oled">
+        <canvas id="oledCanvas" width="128" height="64" aria-label="Working replica of the SatPack Go side-panel display"></canvas>
+        <button class="peek" id="peekBtn" type="button" aria-label="Press like the button on the case"><span></span>try me</button>
+        <p>The display on the side of the case, shown about 3× actual size. It shows charging and battery level; the bottom row scrolls through time remaining, voltage, and the temperature inside the box.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= 04 USES ================= -->
 <section id="uses">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">05</span><h2>One case. Four jobs.</h2><span class="sub">Who runs one</span></div>
+    <h2>One case. Four jobs.</h2>
     <div class="uses">
-      <div class="use">
-        <img src="assets/generated/q_blackout_moon.jpg" alt="Blackout night — every house dark under the moon, SatPack Go set out on the lawn" loading="lazy">
-        <h3>Emergency &amp; home backup</h3>
-        <p>Outages, evacuations, storm season. The case in the closet that keeps your family connected when the towers aren't.</p>
-      </div>
-      <div class="use">
-        <img src="assets/generated/q2_filmset.jpg" alt="SatPack Go beside a cinema camera cart on a remote set" loading="lazy">
-        <h3>Productions &amp; rentals</h3>
-        <p>Remote sets and events. Proven on working productions — buy, or rent by the week. Long-range Wi-Fi option for big sites.</p>
-      </div>
-      <div class="use">
-        <img src="assets/generated/q2_worksite.jpg" alt="SatPack Go at a forestry work site beside hardhat and gloves" loading="lazy">
-        <h3>Field operations</h3>
-        <p>Forestry, construction, energy. Timesheets, safety check-ins, and video calls at sites with zero bars.</p>
-      </div>
-      <div class="use">
-        <img src="assets/generated/q2_winter.jpg" alt="SatPack Go on packed snow beside a snowmobile at dusk" loading="lazy">
-        <h3>Acreage &amp; cabin</h3>
-        <p>Internet where the line never reached — and a lifeline when the road's snowed in. Solar edition runs indefinitely.</p>
-      </div>
+      <div><img class="cut" src="assets/go/emergency.jpg" width="1300" height="867" loading="lazy" alt="SatPack Go in a burnt forest under a red, smoky sun"><h3>Emergency &amp; home backup</h3><p>Outages, evacuations, storm season. The case in the closet that keeps your family connected when the towers aren't.</p></div>
+      <div><img class="cut" src="assets/go/productions.jpg" width="1300" height="867" loading="lazy" alt="SatPack Go on desert sand among boulders"><h3>Productions &amp; rentals</h3><p>Remote sets and events. Proven on working productions — buy, or rent by the week. Long-range Wi-Fi option for big sites.</p></div>
+      <div><img class="cut" src="assets/go/field.jpg" width="1300" height="867" loading="lazy" alt="SatPack Go on the ground at a quarry in evening light"><h3>Field operations</h3><p>Forestry, construction, energy. Timesheets, safety check-ins, and video calls at sites with zero bars.</p></div>
+      <div><img class="cut" src="assets/go/cabin.jpg" width="1300" height="867" loading="lazy" alt="SatPack Go lying in fresh snow at the edge of a forest"><h3>Acreage &amp; cabin</h3><p>Internet where the line never reached — and a lifeline when the road's snowed in. Solar edition runs indefinitely.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ================= 05 EDITIONS ================= -->
-<section id="editions" style="padding-top:0">
+<section id="editions">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-num">06</span><h2>Two editions.</h2><span class="sub">Configurations</span></div>
+    <h2>Two editions.</h2>
     <div class="eds">
-      <div class="ed">
-        <span class="et">Edition 01</span>
-        <h3>SatPack Go</h3>
-        <p class="sub">The standard kit. All-day internet anywhere; recharges at any outlet.</p>
-        <ul>
-          <li>Set it down, switch on — everyone's online</li>
-          <li>Runs 12+ hours on one charge</li>
-          <li>Always know your hours remaining</li>
-          <li>Recharges from any wall outlet</li>
-          <li>Stored for months, ready in minutes</li>
-          <li class="off">Sun-powered — stays online indefinitely (Solar edition)</li>
-        </ul>
-      </div>
-      <div class="ed solar">
-        <span class="et">Edition 02 — Extended ops</span>
-        <h3>SatPack Go — Solar</h3>
-        <p class="sub">The standard kit plus solar charging, for staying out longer.</p>
-        <ul>
-          <li>Everything in the base kit</li>
-          <li>Plug in a folding panel — the sun does the recharging</li>
-          <li>Multi-day outages, remote camps, long deployments</li>
-          <li>Weather-resistant charge port — connects with the case closed</li>
-          <li>The solar controller keeps charging on cloudy days</li>
-          <li>100 W panel bundle available</li>
-        </ul>
-      </div>
-    </div>
-    <div class="fleet">
-      <span class="kicker">Fleet option — for teams running several units</span>
-      <h3>SatPack Go — Fleet</h3>
-      <p>We can build as many units as you need, each with a UniFi access point inside, all paired to a central UniFi gateway of your choice — or delivered unpaired, ready to add to your own network. Contact us for details.</p>
-      <a class="btn" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20Fleet%20—%20Inquiry">Ask about a fleet</a>
+      <div class="ed cut"><p class="lbl">Edition 01</p><h3>SatPack Go</h3><p>The standard kit. All-day internet anywhere; recharges at any outlet.</p>
+        <ul><li>Set it down, switch on — everyone's online</li><li>Runs 12+ hours on one charge</li><li>Always know your hours remaining</li><li>Recharges from any wall outlet</li><li>Stored for months, ready in minutes</li><li class="off">Sun-powered — stays online indefinitely (Solar edition)</li></ul></div>
+      <div class="ed cut"><p class="lbl">Edition 02 — Extended ops</p><h3>SatPack Go — Solar</h3><p>The standard kit plus solar charging, for staying out longer.</p>
+        <ul><li>Everything in the base kit</li><li>Plug in a folding panel — the sun does the recharging</li><li>Multi-day outages, remote camps, long deployments</li><li>Weather-resistant charge port — connects with the case closed</li><li>The solar controller keeps charging on cloudy days</li><li>100 W panel bundle available</li></ul></div>
+      <div class="ed fleet cut"><div><p class="lbl">Fleet option — for teams running several units</p><h3>SatPack Go — Fleet</h3><p class="b soft">We can build as many units as you need, each with a UniFi access point inside, all paired to a central UniFi gateway of your choice — or delivered unpaired, ready to add to your own network. Contact us for details.</p></div><a class="btn dark cut" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20Fleet%20—%20Inquiry">Ask about a fleet</a></div>
     </div>
   </div>
 </section>
 
-
-<!-- ================= 07 PEACE OF MIND ================= -->
-<section id="ready" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><span class="sec-num">07</span><h2>When the grid goes down, set this down.</h2><span class="sub">Peace of mind</span></div>
-    <p class="lede" style="max-width:760px">Cell networks tend to go down in exactly the situations where you need them. This waits charged in a closet or a truck until that day, then gets everyone back online in a few minutes.</p>
-    <figure class="hero-fig">
-      <img src="assets/generated/q_evac_gpt.jpg" alt="Family waiting calmly at their SUV tailgate under wildfire smoke, SatPack Go case deployed flat on the gravel, connected" loading="lazy">
-      <figcaption class="figcap"><b>Fig. 07</b> — Checking the fire map and telling family they're safe, a few minutes after pulling over.</figcaption>
-    </figure>
-  </div>
+<section id="ready" class="ready">
+  <div class="wrap"><h2>When the grid goes down, set this down.</h2>
+    <p class="lede">Cell networks tend to go down in exactly the situations where you need them. This waits charged in a closet or a truck until that day, then gets everyone back online in a few minutes.</p></div>
+  <figure><img src="assets/go/evacuation.jpg" width="1920" height="1080" loading="lazy" alt="Evacuees on their phones under red wildfire smoke, with SatPack Go on the ground between them">
+    <figcaption>Checking the fire map and telling family they're safe, a few minutes after pulling over.</figcaption></figure>
 </section>
 
-
-<!-- ================= ORDER ================= -->
 <section class="order" id="order">
-  <div class="wrap order-grid">
+  <div class="wrap">
     <div>
-      <span class="kicker">Order</span>
       <h2>Built to order. Picked up or hand-delivered in Alberta.</h2>
       <p>Every unit is built and burn-in tested by Genstate in Calgary. Starlink Mini included — service runs on your own Starlink plan, and you can pause it any month you don't need it. Fully refundable until your build starts.</p>
-      <p class="price-line">Alberta only for now. The battery is regulated lithium (UN3481, Class 9), so units are handed over in person rather than couriered — we'll arrange pickup in Calgary or delivery to you. Outside Alberta: <a href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Outside%20Alberta" style="color:var(--org-ink)">email us</a> and we'll let you know when we can ship to you.</p>
-      <div class="mast-ctas" style="margin-top:0">
-        <a class="btn solid" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Enquiry&amp;body=Where%20you%20are%3A%0AHow%20many%20units%3A%0AWhen%20you%20need%20them%3A%0AWhat%20you%27ll%20use%20them%20for%3A%0A">Ask about SatPack Go</a>
-        <a class="btn solid" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20Solar%20—%20Enquiry&amp;body=Where%20you%20are%3A%0AHow%20many%20units%3A%0AWhen%20you%20need%20them%3A%0AWhat%20you%27ll%20use%20them%20for%3A%0A">Ask about Solar</a>
-      </div>
-      <p class="figcap" style="margin-top:14px">Every unit is built to order — tell us what you need and where you are, and we'll tell you what fits. Questions first: <a href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Question" style="color:var(--org-ink)">hello@satpackgo.com</a> · Departments &amp; fleets: see the <a href="departments.html" style="color:var(--org-ink)">departmental page</a>.</p>
+      <p class="soft">Alberta only for now. The battery is regulated lithium (UN3481, Class 9), so units are handed over in person rather than couriered — we'll arrange pickup in Calgary or delivery to you. Outside Alberta: <a class="link" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Outside%20Alberta">email us</a> and we'll let you know when we can ship to you.</p>
+      <div class="btns"><a class="btn cut" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Enquiry&amp;body=Where%20you%20are%3A%0AHow%20many%20units%3A%0AWhen%20you%20need%20them%3A%0AWhat%20you%27ll%20use%20them%20for%3A%0A">Ask about SatPack Go</a><a class="btn dark cut" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20Solar%20—%20Enquiry&amp;body=Where%20you%20are%3A%0AHow%20many%20units%3A%0AWhen%20you%20need%20them%3A%0AWhat%20you%27ll%20use%20them%20for%3A%0A">Ask about Solar</a></div>
+      <p class="soft">Every unit is built to order — tell us what you need and where you are, and we'll tell you what fits. Questions first: <a class="link" href="mailto:hello@satpackgo.com?subject=SatPack%20Go%20—%20Question">hello@satpackgo.com</a> · Departments &amp; fleets: see the <a class="link" href="departments.html">departmental page</a>.</p>
     </div>
     <div>
-      <span class="kicker">How to activate</span>
-      <ol class="how" style="margin-top:16px">
-        <li><span class="hn">1</span><div>Go to <a href="https://starlink.com/activate" style="color:var(--org-ink)">starlink.com/activate</a>.</div></li>
-        <li><span class="hn">2</span><div>Enter the KIT number found on the Starlink inside the case.</div></li>
-        <li><span class="hn">3</span><div>Download the Starlink app to set the Wi-Fi name and password.</div></li>
-        <li><span class="hn">4</span><div>Enjoy.</div></li>
+      <h3>How to activate</h3>
+      <ol>
+        <li>Go to <a class="link" href="https://starlink.com/activate">starlink.com/activate</a>.</li>
+        <li>Enter the KIT number found on the Starlink inside the case.</li>
+        <li>Download the Starlink app to set the Wi-Fi name and password.</li>
+        <li>Enjoy.</li>
       </ol>
     </div>
   </div>
 </section>
+</main>
 
-<footer>
-  <div class="wrap foot">
-    <span style="display:flex;align-items:center;gap:10px"><img src="assets/logo.png" alt="SatPack Go" style="height:13px;width:auto"> Self-Contained Satellite Internet System</span>
-    <span>Manufactured by Genstate · Calgary, AB · Rev. 2026-07 · © 2026 Genstate</span>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <span>SatPack Go · Self-Contained Satellite Internet System</span>
+  <span>Pictures and video are computer-generated.</span>
+  <span>Manufactured by Genstate · Calgary, AB · © 2026 Genstate</span>
+</div></footer>
 
 <script>
-// ---------- OLED replica: the firmware's own FONT5x7 bytes + render_status() layout,
-// ported from firmware/battery_monitor_v6/battery_monitor_v6.ino. Column bytes, bit 0 = top.
 const FONT5x7 = [[0,0,0,0,0],
 [72,108,62,27,1],
 [0,0,0,0,0],
@@ -729,176 +362,28 @@ if (oled) {
   const peek = document.getElementById('peekBtn');
   if (peek) peek.addEventListener('click', () => { screen = (screen + 1) % 3; dwell = 0; draw(); });
 }
-// respect reduced-motion: hold the hero on its poster frame
-if (reduceMotion) {
-  document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
-}
-// ---------- 3D case viewer: zero-dependency WebGL2, flat-shaded via derivatives ----------
+// ---------- hero: the silent loop, and the full video with sound ----------
 (() => {
-  const canvas = document.getElementById('caseCanvas');
-  if (!canvas) return;
-  let started = false;
-  new IntersectionObserver((es, obs) => {
-    if (es.some(e => e.isIntersecting)) { obs.disconnect(); if (!started) { started = true; boot(); } }
-  }, {rootMargin: '300px'}).observe(canvas);
-
-  async function boot() {
-    const gl = canvas.getContext('webgl2', {antialias: true, alpha: true});
-    if (!gl) { canvas.parentElement.style.display = 'none'; return; }
-    const buf = await (await fetch('assets/models/case_exterior.bin')).arrayBuffer();
-    const dv = new DataView(buf);
-    if (dv.getUint32(0, false) !== 0x53504731) return;      // 'SPG1'
-    const nv = dv.getUint32(4, true), nf = dv.getUint32(8, true);
-    const idxBits = dv.getUint8(12);
-    const mn = [], mx = [];
-    for (let i = 0; i < 3; i++) mn.push(dv.getFloat32(16 + i*4, true));
-    for (let i = 0; i < 3; i++) mx.push(dv.getFloat32(28 + i*4, true));
-    let off = 40;
-    const q = new Uint16Array(buf, off, nv*3); off += nv*6;
-    const idx = idxBits === 16 ? new Uint16Array(buf, off, nf*3) : new Uint32Array(buf, off, nf*3);
-    const pos = new Float32Array(nv*3);
-    const ctr = [(mn[0]+mx[0])/2, (mn[1]+mx[1])/2, (mn[2]+mx[2])/2];
-    for (let i = 0; i < nv; i++)
-      for (let c = 0; c < 3; c++)
-        pos[i*3+c] = mn[c] + q[i*3+c]/65535*(mx[c]-mn[c]) - ctr[c];
-    const radius = Math.hypot(mx[0]-mn[0], mx[1]-mn[1], mx[2]-mn[2]) / 2;
-
-    const vsrc = `#version 300 es
-      in vec3 p; uniform mat4 mvp; uniform mat3 mv3; out vec3 vp;
-      void main(){ vp = mv3 * p; gl_Position = mvp * vec4(p,1.0); }`;
-    const fsrc = `#version 300 es
-      precision highp float; in vec3 vp; out vec4 o;
-      void main(){
-        vec3 n = normalize(cross(dFdx(vp), dFdy(vp)));
-        if (n.z < 0.0) n = -n;                               // double-sided, face the camera
-        vec3 L1 = normalize(vec3(0.45, 0.55, 0.75));
-        vec3 L2 = normalize(vec3(-0.6, -0.3, 0.2));
-        float d = 0.24 + 0.62*max(dot(n,L1),0.0) + 0.18*max(dot(n,L2),0.0);
-        vec3 base = vec3(0.184, 0.196, 0.224);
-        o = vec4(base * d * 2.1, 1.0);
-      }`;
-    function sh(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
-    const pr = gl.createProgram();
-    gl.attachShader(pr, sh(gl.VERTEX_SHADER, vsrc));
-    gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fsrc));
-    gl.linkProgram(pr); gl.useProgram(pr);
-    const vao = gl.createVertexArray(); gl.bindVertexArray(vao);
-    const vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb);
-    gl.bufferData(gl.ARRAY_BUFFER, pos, gl.STATIC_DRAW);
-    const loc = gl.getAttribLocation(pr, 'p');
-    gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 0, 0);
-    const ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
-    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, idx, gl.STATIC_DRAW);
-    gl.enable(gl.DEPTH_TEST);
-    const uMVP = gl.getUniformLocation(pr, 'mvp'), uMV3 = gl.getUniformLocation(pr, 'mv3');
-
-    let yaw = -0.6, pitch = -1.1, vyaw = 0, auto = !reduceMotion, dragging = false, needs = true;
-    function mats() {
-      const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
-      // view rotation = Rx(pitch) * Rz(yaw)  (model is Z-up)
-      const r = [
-        cy,      sy,      0,
-        -sy*cp,  cy*cp,   sp,
-        sy*sp,  -cy*sp,   cp
-      ];
-      const w = canvas.clientWidth, h = canvas.clientHeight, asp = w/h;
-      const s = 1/(radius*0.62);
-      const sx = s/Math.max(asp,1), sy2 = s*Math.min(asp,1);
-      // orthographic, z packed to [-0.5,0.5]
-      const m = new Float32Array(16);
-      m[0]=r[0]*sx; m[4]=r[1]*sx; m[8]=r[2]*sx;
-      m[1]=r[3]*sy2; m[5]=r[4]*sy2; m[9]=r[5]*sy2;
-      // NEGATED z row: larger view-z = closer to camera, but WebGL keeps the
-      // SMALLEST clip z (gl.LESS) — without the flip you see the case inside-out.
-      m[2]=-r[6]*0.5/radius; m[6]=-r[7]*0.5/radius; m[10]=-r[8]*0.5/radius;
-      m[15]=1;
-      return [m, new Float32Array(r.length===9 ? [r[0],r[3],r[6], r[1],r[4],r[7], r[2],r[5],r[8]] : r)];
-    }
-    function size() {
-      const dpr = Math.min(devicePixelRatio || 1, 2);
-      const w = canvas.clientWidth*dpr | 0, h = canvas.clientHeight*dpr | 0;
-      if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0,0,w,h); }
-    }
-    function frame() {
-      size();
-      if (auto && !dragging) { yaw += 0.004; needs = true; }
-      if (!dragging && Math.abs(vyaw) > 0.0004) { yaw += vyaw; vyaw *= 0.94; needs = true; }
-      if (needs) {
-        needs = false;
-        gl.clearColor(0,0,0,0);
-        gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-        const [m, r3] = mats();
-        gl.uniformMatrix4fv(uMVP, false, m);
-        gl.uniformMatrix3fv(uMV3, false, r3);
-        gl.drawElements(gl.TRIANGLES, nf*3, idxBits === 16 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, 0);
-      }
-      requestAnimationFrame(frame);
-    }
-    let px = 0, py = 0;
-    canvas.addEventListener('pointerdown', e => {
-      dragging = true; auto = false; px = e.clientX; py = e.clientY; vyaw = 0;
-      canvas.setPointerCapture(e.pointerId);
-      const hint = document.getElementById('modelHint'); if (hint) hint.style.opacity = '0.35';
-    });
-    canvas.addEventListener('pointermove', e => {
-      if (!dragging) return;
-      const dx = e.clientX - px, dy = e.clientY - py; px = e.clientX; py = e.clientY;
-      yaw += dx*0.008; vyaw = dx*0.0025;
-      pitch = Math.min(0.15, Math.max(-1.55, pitch + dy*0.006));
-      needs = true;
-    });
-    canvas.addEventListener('pointerup', () => dragging = false);
-    canvas.addEventListener('pointercancel', () => dragging = false);
-    requestAnimationFrame(frame);
-  }
+  const loop = document.querySelector('video.loop'), d = document.getElementById('player'), v = d.querySelector('video');
+  if (reduceMotion) { loop.removeAttribute('autoplay'); loop.pause(); }
+  document.getElementById('playSound').addEventListener('click', () => { loop.pause(); d.showModal(); v.currentTime = 0; v.play().catch(() => {}); });
+  d.addEventListener('close', () => { v.pause(); if (!reduceMotion) loop.play().catch(() => {}); });
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
 })();
-
-// ---------- anatomy callouts: leader lines + hover pairing ----------
-(function(){
-  const ana = document.getElementById('ana');
-  if (!ana) return;
-  const svg = document.getElementById('anaSvg');
-  const NS = 'http://www.w3.org/2000/svg';
-
-  function draw(){
-    if (getComputedStyle(svg).display === 'none') return;
-    const ar = ana.getBoundingClientRect();
-    svg.setAttribute('viewBox', '0 0 ' + ar.width + ' ' + ar.height);
-    svg.innerHTML = '';
-    ana.querySelectorAll('.ana-label').forEach(lb => {
-      const key = lb.dataset.a;
-      const dot = ana.querySelector('.ana-dot[data-a="' + key + '"]');
-      if (!dot) return;
-      const lr = lb.getBoundingClientRect(), dr = dot.getBoundingClientRect();
-      const dx = dr.left + dr.width/2 - ar.left, dy = dr.top + dr.height/2 - ar.top;
-      const labelLeftOfDot = (lr.left + lr.width/2) < (dr.left + dr.width/2);
-      const lx = (labelLeftOfDot ? lr.right : lr.left) - ar.left;
-      const ly = lr.top + lr.height/2 - ar.top;
-      const ln = document.createElementNS(NS, 'line');
-      ln.setAttribute('x1', lx); ln.setAttribute('y1', ly);
-      ln.setAttribute('x2', dx); ln.setAttribute('y2', dy);
-      ln.dataset.a = key;
-      svg.appendChild(ln);
+// ---------- the case: lines from each label to its part ----------
+(() => {
+  const ana = document.getElementById('ana'), svg = document.getElementById('anaSvg');
+  function draw() {
+    const a = ana.getBoundingClientRect(); svg.setAttribute('viewBox', `0 0 ${a.width} ${a.height}`); svg.innerHTML = '';
+    ana.querySelectorAll('.ana-label').forEach(l => {
+      const p = ana.querySelector(`.ana-dot[data-a="${l.dataset.a}"]`).getBoundingClientRect(), r = l.getBoundingClientRect(), left = r.left < p.left;
+      const n = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      n.setAttribute('x1', (left ? r.right : r.left) - a.left); n.setAttribute('y1', r.top - a.top + 1.5); n.setAttribute('x2', p.left + p.width/2 - a.left); n.setAttribute('y2', p.top + p.height/2 - a.top); n.dataset.a = l.dataset.a; svg.appendChild(n);
     });
   }
-
-  function setOn(key, on){
-    ana.querySelectorAll('[data-a="' + key + '"]').forEach(el =>
-      el.classList.toggle('on', on));
-  }
-  ana.querySelectorAll('.ana-label, .ana-dot').forEach(el => {
-    el.addEventListener('mouseenter', () => setOn(el.dataset.a, true));
-    el.addEventListener('mouseleave', () => setOn(el.dataset.a, false));
-    el.addEventListener('click', () => {
-      const on = !el.classList.contains('on');
-      ana.querySelectorAll('.on').forEach(e => e.classList.remove('on'));
-      if (on) setOn(el.dataset.a, true);
-    });
-  });
-
-  const img = document.getElementById('anaImg');
-  if (img.complete) draw(); else img.addEventListener('load', draw);
-  window.addEventListener('resize', draw);
+  const on = (k, s) => ana.querySelectorAll(`[data-a="${k}"]`).forEach(e => e.classList.toggle('on', s));
+  ana.querySelectorAll('.ana-label,.ana-dot').forEach(e => { e.addEventListener('mouseenter', () => on(e.dataset.a, true)); e.addEventListener('mouseleave', () => on(e.dataset.a, false)); });
+  new ResizeObserver(draw).observe(ana); document.fonts.ready.then(draw);
 })();
 </script>
 </body>
